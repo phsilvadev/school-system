@@ -1,0 +1,13 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o tmp/main.exe ./cmd/server"
+  bin = "tmp/main.exe"
+  include_ext = ["go"]
+  exclude_dir = ["tmp"]
+  exclude_file = []
+  follow_symlink = true
+  log = "build.log"
+  delay = 1000
+  kill_delay = 500
